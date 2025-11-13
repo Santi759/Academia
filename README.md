@@ -29,3 +29,6 @@ Este proyecto es una aplicación **Java** diseñada para simular la gestión de 
     * **Actualiza el archivo de configuración** (`application.properties` o similar) con las credenciales y el nombre de tu base de datos MySQL.
 3.  **Ejecutar:**
     * Compila y ejecuta la aplicación a través de tu IDE (IntelliJ, Eclipse) o usando Maven/Gradle.
+
+4. **Archivos**
+   * En la rama Master está el código completo y en la main hay un rar para bajarlo y extraerlo
